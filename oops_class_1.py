@@ -36,6 +36,18 @@ class InviteeDetails():
     def __str__(self):
         return f'{self.name} with {self.mobile} has rsvp status: {self.rsvp}'
 
+
+class RelativeContact(InviteeDetails):
+    def send_invite(self):
+        super().send_invite()
+        print(f"Invite sent successfully to mobile {self.mobile} for {self.name}")
+
+
+class CloseFriends(RelativeContact):
+
+    pass
+
+
 #  Opps concepts, MRO, passing parameters into methods
 #  Assignment -> Create a separate class for RelativeContact and
 #  InviteDetails class inherits from
