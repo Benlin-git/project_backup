@@ -1,0 +1,92 @@
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>Register</title>-->
+<!--</head>-->
+<!--<body>-->
+<!--    <h2>Register</h2>-->
+
+<!--    <form method="post">-->
+<!--        {% csrf_token %}-->
+
+<!--        &lt;!&ndash; User fields &ndash;&gt;-->
+<!--        {{ form.as_p }}-->
+
+<!--        &lt;!&ndash; Group selection &ndash;&gt;-->
+<!--        <p><strong>Select Role:</strong></p>-->
+<!--        {% for group in groups %}-->
+<!--            <label>-->
+<!--                <input type="radio" name="group" value="{{ group.id }}" required>-->
+<!--                {{ group.name }}-->
+<!--            </label><br>-->
+<!--        {% endfor %}-->
+
+<!--        <button type="submit">Register</button>-->
+<!--    </form>-->
+
+<!--    {% if messages %}-->
+<!--        <ul>-->
+<!--            {% for message in messages %}-->
+<!--                <li>{{ message }}</li>-->
+<!--            {% endfor %}-->
+<!--        </ul>-->
+<!--    {% endif %}-->
+<!--</body>-->
+<!--</html>-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Registration</title>
+</head>
+<body>
+    <h2>Register</h2>
+    <form method="post">
+        {% csrf_token %}
+
+        <label for="id_username">Username:</label><br>
+        <input type="text" name="username" id="id_username" value="{{ form.username.value|default:'' }}">
+        {% if form.username.errors %}
+            <div style="color:red;">{{ form.username.errors.0 }}</div>
+        {% endif %}
+        <br><br>
+
+        <label for="id_email">Email:</label><br>
+        <input type="email" name="email" id="id_email" value="{{ form.email.value|default:'' }}">
+        {% if form.email.errors %}
+            <div style="color:red;">{{ form.email.errors.0 }}</div>
+        {% endif %}
+        <br><br>
+
+        <label for="id_password1">Password:</label><br>
+        <input type="password" name="password1" id="id_password1">
+        {% if form.password1.errors %}
+            <div style="color:red;">{{ form.password1.errors.0 }}</div>
+        {% endif %}
+        <br><br>
+
+        <label for="id_password2">Confirm Password:</label><br>
+        <input type="password" name="password2" id="id_password2">
+        {% if form.password2.errors %}
+            <div style="color:red;">{{ form.password2.errors.0 }}</div>
+        {% endif %}
+        <br><br>
+         <p><strong>Select Role:</strong></p>
+
+            <label>Account Type:</label><br>
+        <input type="radio" name="role" value="user" checked> User<br>
+        <input type="radio" name="role" value="artist" checked> Artist<br>
+        <input type="radio" name="role" value="staff"> Staff<br><br><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    {% if messages %}
+        <ul>
+            {% for message in messages %}
+                <li>{{ message }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+</body>
+</html>
