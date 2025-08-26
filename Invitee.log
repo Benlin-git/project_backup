@@ -1,0 +1,142 @@
+2025-04-03 10:56:58,397 - root - INFO - Created new Invitee: John Doe with RSVP --
+2025-04-03 10:56:58,397 - root - INFO - Getting RSVP detail for John Doe: --
+2025-04-03 11:01:50,676 - root - INFO - Created new Invitee: John Doe with RSVP --
+2025-04-03 11:01:50,676 - root - INFO - Getting RSVP detail for John Doe: --
+2025-04-03 11:06:06,482 - root - INFO - Created new Invitee: John Doe with RSVP --
+2025-04-03 11:06:06,482 - root - INFO - Getting RSVP detail for John Doe: --
+2025-04-03 11:08:39,863 - root - INFO - Created new Invitee: John Doe with RSVP --
+2025-04-03 11:08:39,864 - root - INFO - Getting RSVP detail for John Doe: --
+2025-04-03 11:11:05,771 - root - INFO - Created new Invitee: John Doe with RSVP --
+2025-04-03 11:11:05,771 - root - INFO - Getting RSVP detail for John Doe: --
+2025-04-03 11:17:15,071 - root - DEBUG - this is a test
+2025-04-03 11:27:04,676 - root - INFO - this is a infotest
+2025-04-03 11:41:08,683 - root - INFO - Created new Invitee: John Doe with RSVP --
+2025-04-03 11:41:08,683 - root - INFO - Getting RSVP detail for John Doe: --
+2025-04-05 10:12:09,557 - custom_logg - INFO - This is an info message from my_module
+2025-04-05 10:12:09,557 - root - INFO - Created new Invitee: John Doe with RSVP --
+2025-04-05 10:12:09,558 - root - INFO - Getting RSVP detail for John Doe: --
+2025-04-05 10:12:51,819 - custom_logg - INFO - This is an info message from my_module
+2025-04-05 10:12:51,819 - custom_logg - INFO - This is an info message from my_module
+2025-04-05 10:12:51,820 - root - INFO - Created new Invitee: John Doe with RSVP --
+2025-04-05 10:12:51,820 - root - INFO - Getting RSVP detail for John Doe: --
+2025-04-12 00:05:51,251 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 00:05:51,251 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 00:08:55,075 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 00:08:55,075 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 00:16:27,279 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 00:16:27,279 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 00:16:27,362 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-04-12 00:16:27,363 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("relatives")
+2025-04-12 00:16:27,363 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-04-12 00:16:27,367 - sqlalchemy.engine.Engine - INFO - PRAGMA temp.table_info("relatives")
+2025-04-12 00:16:27,368 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-04-12 00:16:27,368 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("event")
+2025-04-12 00:16:27,368 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-04-12 00:16:27,368 - sqlalchemy.engine.Engine - INFO - PRAGMA temp.table_info("event")
+2025-04-12 00:16:27,369 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-04-12 00:16:27,369 - sqlalchemy.engine.Engine - INFO - 
+CREATE TABLE event (
+	id INTEGER NOT NULL, 
+	title VARCHAR, 
+	location VARCHAR, 
+	date VARCHAR, 
+	PRIMARY KEY (id)
+)
+
+
+2025-04-12 00:16:27,370 - sqlalchemy.engine.Engine - INFO - [no key 0.00019s] ()
+2025-04-12 00:16:32,972 - sqlalchemy.engine.Engine - INFO - ROLLBACK
+2025-04-12 00:17:31,823 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 00:17:31,823 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 00:27:54,999 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 00:27:54,999 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 00:30:26,074 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 00:30:26,074 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 00:31:39,105 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 00:31:39,105 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 00:31:42,936 - root - INFO - Created new Invitee: Ben with RSVP yes
+2025-04-12 00:31:42,936 - custom_logg - INFO - Created new Invitee: Ben with RSVP yes
+2025-04-12 00:31:42,936 - custom_logg - INFO - Created new Invitee: Ben with RSVP yes
+2025-04-12 00:33:56,467 - root - INFO - Created new Invitee: Stef with RSVP yes
+2025-04-12 00:33:56,467 - custom_logg - INFO - Created new Invitee: Stef with RSVP yes
+2025-04-12 00:33:56,467 - custom_logg - INFO - Created new Invitee: Stef with RSVP yes
+2025-04-12 00:34:03,715 - root - INFO - Created new Invitee: Stef with RSVP yes
+2025-04-12 00:34:03,715 - custom_logg - INFO - Created new Invitee: Stef with RSVP yes
+2025-04-12 00:34:03,715 - custom_logg - INFO - Created new Invitee: Stef with RSVP yes
+2025-04-12 01:02:35,695 - root - INFO - Created new Invitee: tef with RSVP yes
+2025-04-12 01:02:35,696 - custom_logg - INFO - Created new Invitee: tef with RSVP yes
+2025-04-12 01:02:35,696 - custom_logg - INFO - Created new Invitee: tef with RSVP yes
+2025-04-12 01:15:56,741 - root - INFO - Created new Invitee: tef with RSVP yes
+2025-04-12 01:15:56,742 - custom_logg - INFO - Created new Invitee: tef with RSVP yes
+2025-04-12 01:15:56,742 - custom_logg - INFO - Created new Invitee: tef with RSVP yes
+2025-04-12 01:23:20,158 - root - INFO - Created new Invitee: John with RSVP yes
+2025-04-12 01:23:20,158 - custom_logg - INFO - Created new Invitee: John with RSVP yes
+2025-04-12 01:23:20,158 - custom_logg - INFO - Created new Invitee: John with RSVP yes
+2025-04-12 01:24:50,794 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 01:24:50,794 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 01:25:17,090 - root - INFO - Created new Invitee: John with RSVP yes
+2025-04-12 01:25:17,090 - custom_logg - INFO - Created new Invitee: John with RSVP yes
+2025-04-12 01:25:17,090 - custom_logg - INFO - Created new Invitee: John with RSVP yes
+2025-04-12 01:30:39,963 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 01:30:39,963 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 01:30:39,982 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-04-12 01:30:39,982 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("event")
+2025-04-12 01:30:39,983 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-04-12 01:30:39,983 - sqlalchemy.engine.Engine - INFO - PRAGMA temp.table_info("event")
+2025-04-12 01:30:39,983 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-04-12 01:30:39,984 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("relatives")
+2025-04-12 01:30:39,984 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-04-12 01:30:39,984 - sqlalchemy.engine.Engine - INFO - PRAGMA temp.table_info("relatives")
+2025-04-12 01:30:39,984 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-04-12 01:30:39,984 - sqlalchemy.engine.Engine - INFO - 
+CREATE TABLE event (
+	id INTEGER NOT NULL, 
+	title VARCHAR, 
+	location VARCHAR, 
+	date VARCHAR, 
+	PRIMARY KEY (id)
+)
+
+
+2025-04-12 01:30:39,984 - sqlalchemy.engine.Engine - INFO - [no key 0.00012s] ()
+2025-04-12 01:30:39,992 - sqlalchemy.engine.Engine - INFO - 
+CREATE TABLE relatives (
+	id INTEGER NOT NULL, 
+	name VARCHAR, 
+	email VARCHAR NOT NULL, 
+	mobile INTEGER, 
+	rsvp VARCHAR, 
+	event_id INTEGER, 
+	PRIMARY KEY (id), 
+	FOREIGN KEY(event_id) REFERENCES event (id)
+)
+
+
+2025-04-12 01:30:39,992 - sqlalchemy.engine.Engine - INFO - [no key 0.00017s] ()
+2025-04-12 01:30:39,996 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-04-12 01:30:40,000 - root - INFO - Created new Invitee: Ben with RSVP yes
+2025-04-12 01:30:40,000 - custom_logg - INFO - Created new Invitee: Ben with RSVP yes
+2025-04-12 01:30:40,000 - custom_logg - INFO - Created new Invitee: Ben with RSVP yes
+2025-04-12 01:30:40,002 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-04-12 01:30:40,003 - sqlalchemy.engine.Engine - INFO - INSERT INTO event (title, location, date) VALUES (?, ?, ?)
+2025-04-12 01:30:40,003 - sqlalchemy.engine.Engine - INFO - [generated in 0.00021s] ('Birthday', 'hall', '10/05/2025')
+2025-04-12 01:30:40,005 - sqlalchemy.engine.Engine - INFO - INSERT INTO relatives (name, email, mobile, rsvp, event_id) VALUES (?, ?, ?, ?, ?)
+2025-04-12 01:30:40,006 - sqlalchemy.engine.Engine - INFO - [generated in 0.00027s] ('Ben', 'ben@gamil.com', 8825789895, 'yes', 1)
+2025-04-12 01:30:40,006 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-04-12 01:31:03,388 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 01:31:03,388 - custom_logg - INFO - This is an info message from my_module
+2025-04-12 01:31:03,427 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-04-12 01:31:03,428 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("event")
+2025-04-12 01:31:03,428 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-04-12 01:31:03,429 - sqlalchemy.engine.Engine - INFO - PRAGMA main.table_info("relatives")
+2025-04-12 01:31:03,429 - sqlalchemy.engine.Engine - INFO - [raw sql] ()
+2025-04-12 01:31:03,430 - sqlalchemy.engine.Engine - INFO - COMMIT
+2025-04-12 01:31:03,434 - root - INFO - Created new Invitee: Ben with RSVP yes
+2025-04-12 01:31:03,434 - custom_logg - INFO - Created new Invitee: Ben with RSVP yes
+2025-04-12 01:31:03,434 - custom_logg - INFO - Created new Invitee: Ben with RSVP yes
+2025-04-12 01:31:03,435 - sqlalchemy.engine.Engine - INFO - BEGIN (implicit)
+2025-04-12 01:31:03,436 - sqlalchemy.engine.Engine - INFO - INSERT INTO event (title, location, date) VALUES (?, ?, ?)
+2025-04-12 01:31:03,436 - sqlalchemy.engine.Engine - INFO - [generated in 0.00020s] ('Birthday', 'hall', '10/05/2025')
+2025-04-12 01:31:03,440 - sqlalchemy.engine.Engine - INFO - INSERT INTO relatives (name, email, mobile, rsvp, event_id) VALUES (?, ?, ?, ?, ?)
+2025-04-12 01:31:03,440 - sqlalchemy.engine.Engine - INFO - [generated in 0.00026s] ('Ben', 'ben@gamil.com', 8825789895, 'yes', 2)
+2025-04-12 01:31:03,441 - sqlalchemy.engine.Engine - INFO - COMMIT

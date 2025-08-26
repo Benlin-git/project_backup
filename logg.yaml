@@ -1,0 +1,22 @@
+version: 1
+
+
+handlers: 
+    file:
+        class: logging.FileHandler
+        filename : invitee.log
+        mode : a
+        formatter: detailed
+        encoding : UTF-8
+#        stream: ext://sys.stdout
+root:
+    level: DEBUG
+    handlers : [file]
+    
+
+formatters: 
+    detailed: 
+        format: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+    
+
+

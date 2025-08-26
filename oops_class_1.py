@@ -6,9 +6,9 @@ class InviteeDetails():
     invite_digital = "Invite.pdf"
 
     def __init__(self, name, email, mobile, rsvp):
-        self.name = name
-        self.email = email
-        self.mobile = mobile
+        self._name = name
+        self._email = email
+        self._mobile = mobile
         self.rsvp = rsvp
 
     def send_invite(self):
@@ -16,7 +16,7 @@ class InviteeDetails():
         send invite content in all languages to mobile
         :return:
         """
-        print(f"Invite sent successfully to mobile {self.mobile} for {self.name}")
+        print(f"Invite sent successfully to mobile {self._mobile} for {self._name}")
 
     def rsvp_details(self):
         """
@@ -25,22 +25,22 @@ class InviteeDetails():
         """
         match self.rsvp:
             case "Attending":
-                print(f"RSVP for {self.name} is attending")
+                print(f"RSVP for {self._name} is attending")
             case "Not Attending":
-                print(f"RSVP for {self.name} is not attending")
+                print(f"RSVP for {self._name} is not attending")
             case "No response":
-                print(f"RSVP for {self.name} to be rem")
+                print(f"RSVP for {self._name} to be rem")
             case _:
                 pass
 
     def __str__(self):
-        return f'{self.name} with {self.mobile} has rsvp status: {self.rsvp}'
+        return f'{self._name} with {self._mobile} has rsvp status: {self.rsvp}'
 
 
 class RelativeContact(InviteeDetails):
     def send_invite(self):
         super().send_invite()
-        print(f"Invite sent successfully to mobile {self.mobile} for {self.name}")
+        # print(f"Invite sent successfully to mobile {self.mobile} for {self.name}")
 
 
 class CloseFriends(RelativeContact):
@@ -65,3 +65,6 @@ class CloseFriends(RelativeContact):
 #            ^^^^^^
 #   File "<input>", line 1, in <module>
 # TypeError: 'InviteeDetails' object is not callable
+
+
+#
